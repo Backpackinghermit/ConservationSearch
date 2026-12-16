@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About — Artifind</title>
+    <meta
+      name="description"
+      content="About Sean Billups, creator of Artifind — a search tool for cultural heritage preservation and conservation."
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&display=swap"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js"></script>
+  </head>
+  <body>
+    <header class="topbar" style="border-bottom: 1px solid var(--border);">
+      <div class="topbar-inner">
+        <a href="./" class="brand">Artifind</a>
+        <nav class="nav-group" aria-label="Primary">
+          <a href="./" class="nav-link">Search</a>
+          <a href="./about.html" class="nav-link" aria-current="page">About</a>
+          <a href="https://www.buymeacoffee.com/seanbillups" class="nav-link" target="_blank" rel="noopener noreferrer">Support</a>
+          <button type="button" id="themeToggle" class="theme-btn" aria-label="Toggle theme">
+            <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-main">
+      <article class="about-container">
+        <div class="about-header">
+          <img
+            src="./images/profilePhoto.jpg"
+            alt="Sean Billups"
+            width="80"
+            height="80"
+            class="about-avatar"
+          />
+          <div>
+            <h1 class="about-title">Sean Billups</h1>
+            <p class="about-meta">Conservator, Designer, Developer &middot; Cardiff University &amp; University of Delaware</p>
+          </div>
+        </div>
+
+        <div class="about-body">
+          <p>
+            I&rsquo;m Sean Billups&mdash;a designer, problem-solver, and researcher working in the
+            field of cultural heritage preservation.
+          </p>
+          <p>
+            With over 5 years of experience in conservation work, I build conservation-specific
+            tools for the field. By integrating technologies such as 3D printing, imaging, digital
+            modeling, and programming, I work to increase access to tools for the analysis and
+            conservation of cultural heritage.
+          </p>
+          <p>
+            When I&rsquo;m not in the lab or my workshop, you&rsquo;ll find me outdoors, exploring,
+            and traveling.
+          </p>
+        </div>
+
+        <div class="about-links">
+          <a href="https://seant.info/" class="pill-link" target="_blank" rel="noopener noreferrer">My Site</a>
+          <a href="https://github.com/Backpackinghermit" class="pill-link" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.buymeacoffee.com/seanbillups" class="pill-link" target="_blank" rel="noopener noreferrer">Support My Work</a>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>&copy; 2023&ndash;2026 Sean Billups</span>
+        <div class="footer-links">
+          <a href="./">Search</a>
+          <a href="https://seant.info/" target="_blank" rel="noopener noreferrer">My Site</a>
+          <a href="https://github.com/Backpackinghermit" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.buymeacoffee.com/seanbillups" target="_blank" rel="noopener noreferrer">Support</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

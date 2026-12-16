@@ -2,122 +2,13 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Search Results — Artifind</title>
-    <meta property="og:title" content="Artifind — Search Results" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" type="image/svg+xml" href="./searchicon.svg" />
-    <link rel="apple-touch-icon" href="./searchicon-192.png" />
-    <link rel="manifest" href="./manifest.json" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
-    />
-    <link rel="stylesheet" href="./css/style.css" />
-    <script src="./script.js"></script>
+    <title>Redirecting — Artifind</title>
+    <script>
+      window.location.replace('./' + window.location.search);
+    </script>
+    <meta http-equiv="refresh" content="0; url=./" />
   </head>
   <body>
-    <header class="site-header">
-      <div class="container header-inner">
-        <a href="./" class="brand" aria-label="Artifind home">
-          <img src="./searchicon.svg" alt="" width="28" height="28" class="brand-mark" />
-          <span>Artifind</span>
-        </a>
-        <div class="header-actions">
-          <nav class="site-nav" aria-label="Primary">
-            <a href="./">Search</a>
-            <a href="./about-me.html">About</a>
-            <a href="https://www.buymeacoffee.com/seanbillups" target="_blank" rel="noopener noreferrer">Support</a>
-          </nav>
-          <button type="button" id="themeToggle" class="theme-toggle" aria-label="Toggle color theme">
-            <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-            </svg>
-            <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="4" />
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
-            </svg>
-          </button>
-        </div>
-      </div>
-    </header>
-
-    <main class="site-main">
-      <div class="results-band">
-        <div class="container">
-          <div class="results-search-wrap">
-            <form id="searchForm" class="search-form" role="search" method="get" action="./search-results.html">
-              <label for="search" class="sr-only">Search heritage science resources</label>
-              <svg class="search-leading-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="11" cy="11" r="7" />
-                <path d="m21 21-4.3-4.3" />
-              </svg>
-              <input
-                type="search"
-                id="search"
-                name="q"
-                class="search-input"
-                placeholder="Search pigments, adhesives, analysis methods, standards..."
-                autocomplete="off"
-                required
-              />
-              <button type="button" id="searchClear" class="search-clear" aria-label="Clear search">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M18 6 6 18M6 6l12 12" />
-                </svg>
-              </button>
-              <span class="search-kbd" aria-hidden="true">/</span>
-              <button type="submit" class="search-button" aria-label="Search">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <circle cx="11" cy="11" r="7" />
-                  <path d="m21 21-4.3-4.3" />
-                </svg>
-                <span>Search</span>
-              </button>
-            </form>
-          </div>
-        </div>
-      </div>
-
-      <section class="results-section">
-        <div class="container">
-          <div class="results-surface">
-            <div id="resultsEmpty" class="results-empty" hidden>
-              <h2>Start a search</h2>
-              <p>Enter a conservation topic, material, or analytical method above to explore indexed resources.</p>
-            </div>
-            <script async src="https://cse.google.com/cse.js?cx=63454d5133bcf4051"></script>
-            <div class="gcse-searchresults-only"></div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container">
-        <div class="footer-grid">
-          <div class="footer-support">
-            <h2 class="footer-heading">Support My Work</h2>
-            <p>
-              Building and maintaining open tools for cultural heritage takes time and care.
-              If you find Artifind helpful in your research or lab work, consider supporting the project.
-            </p>
-          </div>
-          <div class="footer-links-group">
-            <span class="footer-label">Useful Links</span>
-            <a href="./about-me.html">About Me</a>
-            <a href="https://seant.info/" target="_blank" rel="noopener noreferrer">My Site</a>
-            <a href="https://github.com/Backpackinghermit" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://www.buymeacoffee.com/seanbillups" target="_blank" rel="noopener noreferrer">Support</a>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <span>&copy; 2023&ndash;2026 Sean Billups</span>
-          <span>artifind.org</span>
-        </div>
-      </div>
-    </footer>
+    <p>Redirecting to <a href="./">Artifind</a>&hellip;</p>
   </body>
 </html>
