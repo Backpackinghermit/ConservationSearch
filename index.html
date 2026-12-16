@@ -32,6 +32,7 @@
         <div class="topbar-search">
           <form class="search-form" role="search" method="get" action="./">
             <label for="topSearchInput" class="sr-only">Search cultural heritage resources</label>
+            <input type="hidden" name="tab" id="topTabInput" value="" disabled />
             <input
               type="search"
               id="topSearchInput"
@@ -114,7 +115,74 @@
 
     <section class="results-view" aria-label="Search results">
       <div class="results-inner">
-        <div class="gcse-searchresults-only"></div>
+        <div class="source-tabs" role="tablist" aria-label="Result source">
+          <button
+            type="button"
+            id="tabWeb"
+            class="source-tab is-active"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panelWeb"
+            data-tab="web"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M2 12h20" />
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+            <span>Web</span>
+          </button>
+          <button
+            type="button"
+            id="tabPapers"
+            class="source-tab"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panelPapers"
+            data-tab="papers"
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+            </svg>
+            <span>Academic Papers</span>
+          </button>
+        </div>
+
+        <div id="panelWeb" class="tab-panel" role="tabpanel" aria-labelledby="tabWeb">
+          <div class="gcse-searchresults-only"></div>
+        </div>
+
+        <div id="panelPapers" class="tab-panel" role="tabpanel" aria-labelledby="tabPapers" hidden>
+          <div class="papers-toolbar">
+            <span id="papersCount" class="papers-count">Searching OpenAlex&hellip;</span>
+            <div class="papers-controls">
+              <label class="oa-toggle">
+                <input type="checkbox" id="papersOaOnly" />
+                <span>Open Access only</span>
+              </label>
+              <label class="sort-control">
+                <span class="sr-only">Sort papers by</span>
+                <select id="papersSort" class="papers-select">
+                  <option value="relevance_score:desc">Relevance</option>
+                  <option value="publication_date:desc">Newest</option>
+                  <option value="cited_by_count:desc">Most cited</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div id="papersList" class="papers-list" aria-live="polite"></div>
+
+          <nav id="papersPagination" class="papers-pagination" aria-label="Academic papers pagination" hidden>
+            <button type="button" id="papersPrev" class="pill-link">Previous</button>
+            <span id="papersPageInfo" class="papers-page-info"></span>
+            <button type="button" id="papersNext" class="pill-link">Next</button>
+          </nav>
+
+          <p class="papers-attribution">
+            Scholarly metadata powered by <a href="https://openalex.org/" target="_blank" rel="noopener noreferrer">OpenAlex</a>.
+          </p>
+        </div>
       </div>
     </section>
 
@@ -150,6 +218,7 @@
           <li>Peer-reviewed conservation &amp; heritage science journals and abstracts</li>
           <li>Materials, pigments, and analytical reference databases</li>
           <li>Built-in <strong>Archaeology</strong> and <strong>Material Science</strong> result filters</li>
+          <li>Peer-reviewed scholarly search via the open <strong>OpenAlex</strong> catalog</li>
         </ul>
         <p>
           You can also add Artifind directly to your browser&rsquo;s address bar search engines via

@@ -397,6 +397,226 @@ button {
   margin: 0 auto;
 }
 
+/* Primary Source Switcher (Web | Academic Papers) */
+.source-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 4px;
+  margin-bottom: 1.25rem;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.source-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.95rem;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.source-tab:hover {
+  color: var(--text);
+}
+
+.source-tab.is-active {
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: var(--shadow-bar);
+}
+
+.source-tab.is-active svg {
+  color: var(--accent);
+}
+
+/* Academic Papers Panel (OpenAlex) */
+.papers-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.85rem;
+  margin-bottom: 0.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.papers-count {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.papers-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.oa-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.84rem;
+  color: var(--text);
+  cursor: pointer;
+  user-select: none;
+}
+
+.oa-toggle input {
+  accent-color: var(--accent);
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.papers-select {
+  height: 32px;
+  padding: 0 0.65rem;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+
+.papers-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.paper-card {
+  padding: 1.2rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.paper-card:last-child {
+  border-bottom: none;
+}
+
+.paper-title {
+  margin: 0 0 0.3rem;
+  font-size: 1.06rem;
+  font-weight: 600;
+  line-height: 1.38;
+}
+
+.paper-title a {
+  color: var(--accent);
+}
+
+.paper-title a:hover {
+  color: var(--accent-hover);
+}
+
+.paper-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.6rem;
+  margin-bottom: 0.45rem;
+  font-size: 0.83rem;
+  color: var(--url-color);
+}
+
+.paper-meta-sep {
+  color: var(--text-faint);
+}
+
+.paper-abstract {
+  margin: 0 0 0.65rem;
+  font-size: 0.92rem;
+  line-height: 1.58;
+  color: var(--text-muted);
+}
+
+.paper-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.paper-badge-oa {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.18rem 0.6rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.paper-badge-oa:hover {
+  text-decoration: underline;
+}
+
+.paper-stat {
+  color: var(--text-muted);
+}
+
+.paper-link {
+  color: var(--text-muted);
+}
+
+.paper-link:hover {
+  color: var(--accent);
+}
+
+.papers-state {
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.papers-state p {
+  margin: 0 0 1rem;
+}
+
+.papers-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.papers-pagination button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.papers-page-info {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.papers-attribution {
+  margin: 1.5rem 0 0;
+  font-size: 0.8rem;
+  color: var(--text-faint);
+}
+
 /* ==========================================================================
    Google Programmable Search Engine (CSE) Formatting
    Clean, high-contrast styling for both light & dark themes
