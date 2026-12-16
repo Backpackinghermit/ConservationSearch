@@ -1,188 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Artifind</title>
-    <meta property="og:title" content="Artifind - Conservation Search" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta charset="utf-8" />
-    <meta property="twitter:card" content="summary_large_image" />
-    <link rel="manifest" href="manifest.json">
-
-
-    <style data-tag="reset-style-sheet">
-      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}input {  padding: 2px 4px;}img {  display: block;}html { scroll-behavior: smooth  }
-    </style>
-    <style data-tag="default-style-sheet">
-      html {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen","Ubuntu", "Cantarell", "Fira Sans","Droid Sans", "Helvetica Neue", sans-serif;
-        font-size: 1.12rem;
-      }
-
-      body {
-        font-weight: 300;
-        font-style:normal;
-        text-decoration: none;
-        text-transform: none;
-        letter-spacing: normal;
-        line-height: 1.75;
-        color: var(--dl-color-gray-900);
-        background-color: var(--dl-color-gray-white);
-
-      }
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Artifind — Conservation &amp; Heritage Science Search</title>
+    <meta
+      name="description"
+      content="Artifind is a focused search tool for cultural heritage preservation, conservation, and heritage science."
+    />
+    <meta property="og:title" content="Artifind — Conservation Search" />
+    <meta
+      property="og:description"
+      content="A focused search tool for cultural heritage preservation and heritage science."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="./searchicon.svg" />
+    <link rel="apple-touch-icon" href="./searchicon-192.png" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400;1,600;1,700;1,800&amp;display=swap"
-      data-tag="font"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
     />
-  <link rel="stylesheet" href="/nordsec-TVWkJOQa_sRISfRj/stylesheet?id=sHHXcggLh-TYeeGZ"><link rel="stylesheet" href="/nordsec-TVWkJOQa_sRISfRj/stylesheet?id=7azl42xlpRzmKt9g"></head>
-  <body>
     <link rel="stylesheet" href="./css/style.css" />
-    <div>
-      <link href="./css/index.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./" class="brand" aria-label="Artifind home">
+          <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+          </svg>
+          <span>Artifind</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="./" aria-current="page">Search</a>
+          <a href="./about-me.html">About</a>
+          <a href="https://www.buymeacoffee.com/seanbillups" target="_blank" rel="noopener noreferrer">Support</a>
+        </nav>
+      </div>
+    </header>
 
-      <div class="search-page-container">
-        <div class="search-page-container1">
-          <div class="search-page-fixed-header">
-            <div
-              data-role="Header"
-              class="header1-header header1-root-class-name2"
-            >
-              <div class="header1-container">
-                <h1 class="header1-heading TextSM">
-                  <a href="https://artifind.org" class="header1-link">ARTIFIND</a>
-                </h1>
-                <div class="header1-container1"></div>
-                <div class="header1-container2"></div>
-              </div>
-              <div data-role="BurgerMenu" class="header1-burger-menu">
-                <svg viewBox="0 0 1024 1024" class="header1-icon">
-                  <path
-                    d="M128 256h768v86h-768v-86zM128 554v-84h768v84h-768zM128 768v-86h768v86h-768z"
-                  ></path>
-                </svg>
-              </div>
-              <div class="header1-container3"></div>
-              <div data-role="MobileMenu" class="header1-mobile-menu">
-                <div class="header1-top">
-                  <h1 class="header1-heading TextSM">
-                    <a href="https://artifind.org" class="header1-link">ARTIFIND</a>
-                  </h1>
-                  <div data-role="CloseMobileMenu" class="header1-close-menu">
-                    <svg viewBox="0 0 1024 1024" class="header1-icon02">
-                      <path
-                        d="M810 274l-238 238 238 238-60 60-238-238-238 238-60-60 238-238-238-238 60-60 238 238 238-238z"
-                      ></path>
-                    </svg>
-                  </div>
-                </div>
-                <div class="header1-mid">
-                  <div class="header1-container4">
-                   
-                    <span class="header1-text TextSM"></span>
-                  </div>
-                  <div class="header1-container5">
-                   
-                    <span class="header1-text1 TextSM"></span>
-                  </div>
-                </div>
-                <div class="header1-bot">
-                 
-                </div>
-              </div>
-            </div>
+    <main class="site-main">
+      <section class="hero">
+        <div class="hero-inner">
+          <h1 class="hero-title">Artifind</h1>
+          <p class="hero-subtitle">A focused search tool for conservation &amp; heritage science</p>
+
+          <form id="searchForm" class="search-form" role="search" method="get" action="./search-results.html">
+            <label for="search" class="sr-only" hidden>Search heritage science resources</label>
+            <input
+              type="search"
+              id="search"
+              name="q"
+              class="search-input"
+              placeholder="Search conservation literature, materials, techniques..."
+              autocomplete="off"
+              autofocus
+              required
+            />
+            <button type="submit" class="search-button" aria-label="Search">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M10.5 3a7.5 7.5 0 0 1 5.96 12.05l4.24 4.24a1 1 0 0 1-1.41 1.41l-4.24-4.24A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z" />
+              </svg>
+              <span>Search</span>
+            </button>
+          </form>
+
+          <p class="search-hint">Press <span class="kbd">/</span> anytime to focus search</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-support">
+            <h2 class="footer-heading">Support My Work</h2>
+            <p>
+              Building and maintaining open tools for cultural heritage takes time and care.
+              If you find Artifind helpful in your research or lab work, consider supporting the project.
+            </p>
+          </div>
+          <div class="footer-links-group">
+            <span class="footer-label">Useful Links</span>
+            <a href="./about-me.html">About Me</a>
+            <a href="https://seant.info/" target="_blank" rel="noopener noreferrer">My Site</a>
+            <a href="https://github.com/Backpackinghermit" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.buymeacoffee.com/seanbillups" target="_blank" rel="noopener noreferrer">Support</a>
           </div>
         </div>
-        <div class="search-page-section1">
-           <div class="search-page-container2">
-            <div class="search-page-container3">
-              <h3 class="search-page-text Healine">Artifind</h3>
-              <span class="footer1-text02 TextXS">A search tool for heritage science</span>
-              <div class="search-bar-container search-bar-root-class-name">
-                <form id="searchForm" method="get" action="https://artifind.org/search-results">
-                  <input
-                      type="text"
-                      autofocus=""
-                      placeholder="search"
-                      class="search-bar-textinput input"
-                      name="q" id="search" size="25" value=""
-                  />
-                  <input type="submit" class="invisible-submit" />
-              </form>
-              <button type="button" class="search-bar-button button" onclick="submitSearchForm()">
-                <svg viewBox="0 0 1024 1024" class="search-bar-icon">
-                    <path
-                    d="M406 598q80 0 136-56t56-136-56-136-136-56-136 56-56 136 56 136 136 56zM662 598l212 212-64 64-212-212v-34l-12-12q-76 66-180 66-116 0-197-80t-81-196 81-197 197-81 196 81 80 197q0 42-20 95t-46 85l12 12h34z"
-                  ></path>
-                  </svg>
-              </div>
-              
-            <button id="installButton" class="AddToHome" display="none">Add to Home</button>
-            </div>
-          </div>
-         
-        </div>
-        <div class="footer1-container footer1-root-class-name1">
-          <div class="footer1-container1">
-            <div class="footer1-container2">
-              <h1 class="footer1-text TextXL">Support My Work</h1>
-              <span class="footer1-text01">
-                Making these tools and running them takes a lot of work and
-                time; if you find my work helpful and would like to support me as I try to make useful
-                things, use the support link on the right. Thank you!
-              </span>
-            </div>
-            <div class="footer1-container3">
-              <div class="footer1-container4">
-                <span class="footer1-text02 TextXS">USEFUL LINKS</span>
-                <a href="https://artifind.org/about-me" class="footer1-text03 TextSM">About Me</a>
-                <a href="https://seant.info/" class="footer1-text04 TextSM">My Site</a>
-                <a href="https://github.com/Backpackinghermit" class="footer1-text05 TextSM">Github</a>
-                <a href="https://www.buymeacoffee.com/seanbillups" class="footer1-text06 TextSM">Support</a>
-            </div>            
-            
-            </div>
-          </div>
-          <div class="footer1-container6"></div>
-          <span class="footer1-text12 TextSM">
-            Copyright © 2023 by Sean Billups
-          </span>
+        <div class="footer-bottom">
+          &copy; 2023&ndash;2026 Sean Billups
         </div>
       </div>
-    </div>
-    <script src="https://unpkg.com/@teleporthq/teleport-custom-scripts"></script>
-    <script>
-      if ('serviceWorker' in navigator) {
-          window.addEventListener('load', function() {
-              navigator.serviceWorker.register('/service-worker.js').then(function(registration) {
-                  // Registration was successful
-                  console.log('ServiceWorker registration successful with scope: ', registration.scope);
-              }, function(err) {
-                  // Registration failed
-                  console.log('ServiceWorker registration failed: ', err);
-              });
-          });
-      }
-  </script>
-    <script>
-      document.getElementById('searchForm').onsubmit = function() {
-          // Check if the search input has a value
-          var searchValue = document.getElementById('searchInput').value;
-          if (!searchValue) {
-              // Prevent form submission if the search input is empty
-              return false;
-          }
-          // Clear the form input after submission
-          document.getElementById('searchInput').value = '';
-      };
-  
-      function submitSearchForm() {
-          // Manually submit the form
-          document.getElementById('searchForm').submit();
-      }
-  </script>
-  <script src="./script.js"></script>
-  <button class="install-button"></button>
-  
+    </footer>
+
+    <script src="./script.js"></script>
   </body>
 </html>

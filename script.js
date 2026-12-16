@@ -1,41 +1,41 @@
-document.addEventListener('DOMContentLoaded', (event) => {
-  if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.ready.then(registration => {
-      registration.unregister();
+document.addEventListener('DOMContentLoaded', () => {
+  const searchForm = document.getElementById('searchForm');
+  const searchInput = document.getElementById('search');
+
+  // Sync query parameter into search input and page title on results page
+  const params = new URLSearchParams(window.location.search);
+  const query = params.get('q');
+  if (query && searchInput) {
+    searchInput.value = query;
+    document.title = `${query} — Artifind`;
+  }
+
+  // Prevent submitting empty/whitespace-only queries
+  if (searchForm && searchInput) {
+    searchForm.addEventListener('submit', (event) => {
+      const trimmed = searchInput.value.trim();
+      if (!trimmed) {
+        event.preventDefault();
+        searchInput.focus();
+        return;
+      }
+      searchInput.value = trimmed;
     });
   }
 
-  let deferredPrompt;
+  // Keyboard shortcut: "/" focuses the search input, "Escape" blurs it
+  document.addEventListener('keydown', (event) => {
+    if (!searchInput) return;
 
-  window.addEventListener('beforeinstallprompt', (e) => {
-    e.preventDefault();
-    deferredPrompt = e;
-    // Conditionally show the install button
-    if (shouldShowInstallButton()) {
-      showInstallButton();
+    const activeTag = document.activeElement?.tagName;
+    const isTyping = activeTag === 'INPUT' || activeTag === 'TEXTAREA' || document.activeElement?.isContentEditable;
+
+    if (event.key === '/' && !isTyping && !event.ctrlKey && !event.metaKey && !event.altKey) {
+      event.preventDefault();
+      searchInput.focus();
+      searchInput.select();
+    } else if (event.key === 'Escape' && document.activeElement === searchInput) {
+      searchInput.blur();
     }
   });
-
-  function shouldShowInstallButton() {
-    // Check if the deferredPrompt is available and the app is not installed
-    return deferredPrompt && !navigator.standalone;
-  }
-
-  function showInstallButton() {
-    const installButton = document.getElementById('installButton');
-    // Check if the button element is present
-    if (installButton) {
-      installButton.style.display = 'block'; // Use 'block' to explicitly set the display property
-      installButton.addEventListener('click', onInstallButtonClick);
-    }
-  }
-
-  async function onInstallButtonClick() {
-    if (deferredPrompt) {
-      deferredPrompt.prompt();
-      const { outcome } = await deferredPrompt.userChoice;
-      console.log(`User response to the install prompt: ${outcome}`);
-      deferredPrompt = null;
-    }
-  }
 });
