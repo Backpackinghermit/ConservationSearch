@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Artifind</ShortName>
+  <Description>Search cultural heritage and conservation science resources on Artifind.</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Image width="32" height="32" type="image/svg+xml">https://artifind.org/favicon.svg</Image>
+  <Url type="text/html" method="get" template="https://artifind.org/?q={searchTerms}" />
+</OpenSearchDescription>

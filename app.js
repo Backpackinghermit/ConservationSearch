@@ -1,7 +1,7 @@
 (() => {
+  // Default to crisp light mode unless the user explicitly chose dark mode
   const saved = localStorage.getItem('artifind-theme');
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-  const theme = saved === 'light' || saved === 'dark' ? saved : prefersDark ? 'dark' : 'light';
+  const theme = saved === 'dark' ? 'dark' : 'light';
   document.documentElement.setAttribute('data-theme', theme);
 })();
 
@@ -23,6 +23,30 @@ document.addEventListener('DOMContentLoaded', () => {
       document.documentElement.setAttribute('data-theme', next);
       localStorage.setItem('artifind-theme', next);
       syncLabel();
+    });
+  }
+
+  // Sources modal (<dialog>)
+  const sourcesDialog = document.getElementById('sourcesDialog');
+  if (sourcesDialog) {
+    document.querySelectorAll('[data-open-sources]').forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        if (typeof sourcesDialog.showModal === 'function') {
+          sourcesDialog.showModal();
+        }
+      });
+    });
+
+    const closeBtn = sourcesDialog.querySelector('[data-close-sources]');
+    if (closeBtn) {
+      closeBtn.addEventListener('click', () => sourcesDialog.close());
+    }
+
+    // Close when clicking the backdrop outside the dialog box
+    sourcesDialog.addEventListener('click', (event) => {
+      if (event.target === sourcesDialog) {
+        sourcesDialog.close();
+      }
     });
   }
 
